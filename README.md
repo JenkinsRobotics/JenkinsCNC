@@ -41,7 +41,7 @@ Development Status : <mark style="background-color: red"> &nbsp; NOT ACTIVE &nbs
 
 Did this project help you? Consider supporting! 
 
-Consider Subscribing: https://bit.ly/2DgZyuq <br>
+Consider Subscribing: https://www.youtube.com/@Jenkins_Robotics <br>
 Patreon ➔ https://www.patreon.com/JenkinsRobotics <br>
 Venmo ➔ https://venmo.com/u/JenkinsRobotics <br>
 
@@ -212,7 +212,7 @@ That’s  all Folks. Hope this can help you in some way.
 
 SUPPORT US ► 
 
-Consider Subscribing: https://bit.ly/2DgZyuq <br>
+Consider Subscribing: https://www.youtube.com/@Jenkins_Robotics <br>
 Patreon ➔ https://www.patreon.com/JenkinsRobotics  <br>
 Venmo ➔ https://venmo.com/u/JenkinsRobotics <br>
 
